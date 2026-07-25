@@ -12,21 +12,13 @@ export default function Home() {
   return (
     <main id="top" className="min-h-screen bg-white">
       <Navbar />
-
       <Hero />
-
       <Services />
-
       <Athena />
-
       <About />
-
       <WhyUs />
-
       <Research />
-
       <Contact />
-
       <Footer />
     </main>
   );
